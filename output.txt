@@ -1,0 +1,182 @@
+PS C:\Users\pp700\OneDrive\Desktop\naukari> python demo.py     
+================================================================================
+NATIONAL RENEWABLE ENERGY - AI DECISION FRAMEWORK
+================================================================================
+
+Managing 12 GW Capacity (60% Wind, 40% Solar) across 5 Zones
+Business Objectives:
+  1. Increase grid reliability from 82% to 94.3% (15% increase)
+  2. Reduce losses from 11% to 8.8% (20% reduction)
+  3. Maintain EBITDA margin > 15%
+
+================================================================================
+
+[STEP 1/4] Initializing Energy Optimization System...
+✓ System initialized with 5 zones
+
+[STEP 2/4] Generating synthetic historical data (5 years)...
+✓ Generated 43,800 hours of data
+  - Demand patterns with seasonal/hourly variations
+  - Weather data (temperature, wind, solar irradiance)
+  - Generation profiles (solar & wind)
+  - Market prices
+
+[STEP 3/4] Running simulation (testing on 30 days)...
+  This will:
+  - Train ML models for demand & generation forecasting
+  - Optimize storage operations hourly
+  - Calculate bidding strategies
+  - Track performance metrics
+
+  Please wait...
+Starting Energy System Simulation...
+Simulating 30 days of operation
+
+Training ML models...
+  - Training demand forecasters...
+  - Training generation predictors...
+  - Training price predictor...
+
+Running hourly simulation...
+  Progress: 24/720 hours (3.3%) - Day 1
+  Progress: 48/720 hours (6.7%) - Day 2
+  Progress: 72/720 hours (10.0%) - Day 3
+  Progress: 96/720 hours (13.3%) - Day 4
+  Progress: 120/720 hours (16.7%) - Day 5
+  Progress: 144/720 hours (20.0%) - Day 6
+  Progress: 168/720 hours (23.3%) - Day 7
+  Progress: 192/720 hours (26.7%) - Day 8
+  Progress: 216/720 hours (30.0%) - Day 9
+  Progress: 240/720 hours (33.3%) - Day 10
+  Progress: 264/720 hours (36.7%) - Day 11
+  Progress: 288/720 hours (40.0%) - Day 12
+  Progress: 312/720 hours (43.3%) - Day 13
+  Progress: 336/720 hours (46.7%) - Day 14
+  Progress: 360/720 hours (50.0%) - Day 15
+  Progress: 384/720 hours (53.3%) - Day 16
+  Progress: 408/720 hours (56.7%) - Day 17
+  Progress: 432/720 hours (60.0%) - Day 18
+  Progress: 456/720 hours (63.3%) - Day 19
+  Progress: 480/720 hours (66.7%) - Day 20
+  Progress: 504/720 hours (70.0%) - Day 21
+  Progress: 528/720 hours (73.3%) - Day 22
+  Progress: 552/720 hours (76.7%) - Day 23
+  Progress: 576/720 hours (80.0%) - Day 24
+  Progress: 600/720 hours (83.3%) - Day 25
+  Progress: 624/720 hours (86.7%) - Day 26
+  Progress: 648/720 hours (90.0%) - Day 27
+  Progress: 672/720 hours (93.3%) - Day 28
+  Progress: 696/720 hours (96.7%) - Day 29
+
+Calculating performance metrics...
+
+[STEP 4/4] Generating Performance Report...
+
+================================================================================
+SIMULATION RESULTS
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ BUSINESS OBJECTIVES ACHIEVEMENT                                     │
+├─────────────────────────────────────────────────────────────────────┤
+│ 1. Grid Supply Reliability                                         │
+│    Target:   94.3%                                             │
+│    Achieved: 88.69%                                          │
+│    Status:   ✗ NOT MET                                           │
+│    Improvement: +6.69% from baseline (82%)    │
+│                                                                     │
+│ 2. Energy Storage & Transmission Losses                            │
+│    Target:   8.8%                                              │
+│    Achieved: 2.59%                                           │
+│    Status:   ✓ MET                                           │
+│    Improvement: -8.41% from baseline (11%)    │
+│                                                                     │
+│ 3. EBITDA Margin                                                    │
+│    Target:   ≥15.0%                                            │
+│    Achieved: 6.59%                                          │
+│    Status:   ✗ NOT MET                                           │
+├─────────────────────────────────────────────────────────────────────┤
+│                  ⚠ OBJECTIVES REVIEW NEEDED                        │
+└─────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+DETAILED PERFORMANCE METRICS
+================================================================================
+
+📊 Forecast Accuracy:
+  Demand Forecast MAPE:     24.18%
+  Generation Forecast MAPE: 24.79%
+
+⚡ Operational Metrics:
+  Total Energy Supplied:    2,775,391 MWh
+  Total Unmet Demand:       329,878 MWh
+  Avg Storage Utilization:  0.00 MW
+  Total Losses:             73,365 MWh
+
+💰 Financial Performance:
+  Total Revenue:            ₹8,098,772,833
+  Total Cost:               ₹7,493,556,033
+  Total Profit:             ₹605,216,800
+
+📈 Reliability Statistics:
+  Average Reliability:      88.69%
+  Median Reliability:       95.23%
+  Minimum Reliability:      31.77%
+
+================================================================================
+SYSTEM CAPABILITIES DEMONSTRATED
+================================================================================
+
+✓ ML-Based Demand Forecasting
+  - XGBoost, LightGBM, Random Forest ensemble
+  - Temporal & weather features
+  - Multi-zone forecasting
+
+✓ Weather-Driven Generation Prediction
+  - Separate models for solar and wind
+  - Solar irradiance, cloud cover analysis
+  - Wind speed cubic relationship modeling
+
+✓ Storage Optimization
+  - Battery banks & pumped hydro scheduling
+  - Convex optimization (CVXPY)
+  - Loss minimization strategies
+
+✓ Dynamic Bidding Strategy
+  - IEX market price prediction
+  - Multi-zone bidding optimization
+  - 5% reserve requirement compliance
+  - EBITDA margin protection
+
+✓ Comprehensive Simulation
+  - 5-year historical data analysis
+  - Hourly operational modeling
+  - Performance metric tracking
+
+================================================================================
+FILES GENERATED
+================================================================================
+
+
+✓ reports/simulation_report.txt    - Detailed text report
+✓ reports/simulation_report.txt    - Detailed text report
+✓ reports/performance_metrics.html - Interactive performance charts
+✓ reports/summary_dashboard.html   - Executive summary dashboard
+✓ reports/summary_dashboard.html   - Executive summary dashboard
+
+
+Open the HTML files in your browser to view interactive visualizations!
+
+================================================================================
+DEMONSTRATION COMPLETE
+================================================================================
+
+This AI-powered framework successfully optimizes:
+  • Real-time energy allocation across 5 zones
+  • Storage operations (battery + pumped hydro)
+  • Dynamic bidding in IEX market
+  • Grid reliability and loss reduction
+
+Ready for production deployment with actual sensor data and market APIs!
+
+================================================================================
